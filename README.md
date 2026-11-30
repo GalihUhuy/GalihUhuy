@@ -67,21 +67,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/GalihUhuy">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GalihUhuy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</a>
-<a href="https://github.com/GalihUhuy">
-<img height="170" src="https://streak-stats.demolab.com?user=GalihUhuy&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 <p><b>Thanks for visiting my profile!</b></p>
