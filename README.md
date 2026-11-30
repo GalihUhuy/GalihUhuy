@@ -78,14 +78,6 @@
 
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=GalihUhuy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
-
-</div>
-
 ---
 
 <div align="center">
