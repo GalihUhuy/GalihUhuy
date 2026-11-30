@@ -90,26 +90,3 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F172A&height=80&section=footer" width="100%" />
 
 </div>
-
-## 📚 Currently Learning
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,rust,go,assembly&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Reverse%20Engineering-Learning-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Binary%20Analysis-Learning-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Web%20Security-Learning-16A34A?style=flat-square" />
-</p>
-
-## 🔭 Exploring
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,kotlin,php,js,ts,go,rust,r,perl,zig,nim,dart,ruby,swift,lua,scala,elixir,haskell,ocaml,solidity,fortran&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Assembly-Low--Level%20Programming-64748B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Fish-Shell-4AAE46?style=flat-square" />
-</p>
