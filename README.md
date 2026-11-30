@@ -42,12 +42,14 @@
 
 ## 📚 Currently Learning
 
-<p>
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-Systems%20Programming-A8B9CC?style=flat-square&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-Programming-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-Systems%20Programming-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-Backend%20Development-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,rust,go,assembly&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Reverse%20Engineering-Learning-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Binary%20Analysis-Learning-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Web%20Security-Learning-16A34A?style=flat-square" />
 </p>
 
 ## 🔭 Exploring
