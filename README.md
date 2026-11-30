@@ -90,3 +90,25 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:0F172A&height=80&section=footer" width="100%" />
 
 </div>
+
+## 📚 Currently Learning
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,kotlin,php,js,ts,go,rust,r,perl,zig,nim,dart,ruby,swift,lua,scala,elixir,haskell,ocaml,solidity,fortran&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Assembly-Low--Level%20Programming-64748B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Fish-Shell-4AAE46?style=flat-square" />
+</p>
+
+## 🔭 Exploring
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,kotlin,php,js,ts,go,rust,r,perl,zig,nim,dart,ruby,swift,lua,scala,elixir,haskell,ocaml,solidity,fortran&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Assembly-Low--Level%20Programming-64748B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Fish-Shell-4AAE46?style=flat-square" />
+</p>
