@@ -31,3 +31,15 @@
 *Keep building. Keep exploring. Keep learning.*
 
 </div>
+## 💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,kotlin,php,js,ts,go,rust,assembly,bash,powershell&theme=dark" />
+</p>
+
+## ⚙️ Technologies & Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,arch,git,github,docker,vscode,idea,androidstudio,mysql,sqlite,supabase,spring,react,nodejs,fastapi&theme=dark" />
+</p>
+
