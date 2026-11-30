@@ -1,10 +1,6 @@
 <div align="center">
 
-# Hey There! 👋, I am Galih
-
-### Developer | Cybersecurity Enthusiast
-
-Building software, exploring systems, and learning something new every day.
+# woi
 
 </div>
 
