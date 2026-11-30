@@ -5,7 +5,6 @@
 <p>
   <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/Interest-Cybersecurity-16A34A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Environment-Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
 </p>
 
 <p><i>Building software, exploring systems, and understanding how technology works.</i></p>
@@ -14,16 +13,7 @@
 
 ---
 
-## 👨‍💻 About Me
 
-Im a developer interested in software engineering, cybersecurity, and understanding systems from the inside out.
-
-- Interested in software development and cybersecurity.
-- Exploring reverse engineering and binary analysis.
-- Learning about web security and system internals.
-- Enjoy experimenting with Linux and open-source technologies.
-
----
 
 ## 💻 Programming Languages
 
