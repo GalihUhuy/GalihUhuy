@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=180&section=header&text=HELIOPIO&fontSize=55&fontColor=FFFFFF&fontAlignY=42" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=180&section=header&text=LARP&fontSize=55&fontColor=FFFFFF&fontAlignY=42" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=flat-square" />
